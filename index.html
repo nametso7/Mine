@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Natali | From Nametso</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #100d0e;
+  color: #f5e9e5;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+section {
+  min-height: 100vh;
+  padding: 50px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(12,7,9,.65), rgba(12,7,9,.92)),
+    radial-gradient(circle at center, #741d2e, #100d0e 75%);
+}
+
+.eyebrow {
+  color: #c5a477;
+  letter-spacing: 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(55px, 12vw, 85px);
+  font-weight: normal;
+  margin: 25px 0;
+  color: #e6c5a4;
+}
+
+h2 {
+  font-weight: normal;
+  color: #d4a17d;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+p {
+  max-width: 570px;
+  font-size: 17px;
+  line-height: 2;
+  color: #e4d5d0;
+  margin: 12px auto;
+}
+
+button {
+  background: transparent;
+  border: 1px solid #b88a69;
+  color: #e8c9a7;
+  padding: 15px 30px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: .4s;
+}
+
+button:hover {
+  background: #8a263b;
+  border-color: #8a263b;
+}
+
+.line {
+  height: 1px;
+  width: 65px;
+  background: #bd8e6e;
+  margin: 25px auto;
+}
+
+.story {
+  background: linear-gradient(180deg, #1b1012, #35131c, #100d0e);
+}
+
+.video-box {
+  width: min(100%, 500px);
+  height: 280px;
+  border: 1px solid #8c5c4e;
+  background:
+    radial-gradient(circle at center, #79283b, #1a1013 75%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 0 40px #40131e;
+}
+
+.video-box span {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.letter {
+  background: #171012;
+}
+
+.letter-card {
+  border: 1px solid #60413b;
+  padding: 35px 25px;
+  max-width: 620px;
+  background: rgba(255,255,255,.025);
+}
+
+.secret {
+  display: none;
+  margin-top: 30px;
+}
+
+.final {
+  background:
+    radial-gradient(ellipse at center, #511b29, #100d0e 75%);
+}
+
+.signature {
+  color: #c69a76;
+  font-style: italic;
+  font-size: 23px;
+  margin-top: 35px;
+}
+
+footer {
+  color: #987c71;
+  font-size: 12px;
+  padding: 20px;
+  background: #100d0e;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="eyebrow">A personal message</div>
+
+  <h1>Natali.</h1>
+
+  <div class="line"></div>
+
+  <p>
+    For the man who holds a special place
+    in my heart.
+  </p>
+
+  <p>
+    There are things I may not say every day,
+    but today I want you to remember something.
+  </p>
+
+  <button onclick="goTo('story')">
+    TAKE A MOMENT
+  </button>
+</section>
+
+<section class="story" id="story">
+  <div class="eyebrow">Something from my heart</div>
+
+  <h2>It's always been you.</h2>
+
+  <div class="video-box">
+    <span>🎬</span>
+    <p>A little reminder of how beautiful love can be.</p>
+  </div>
+
+  <p>
+    If I could capture the feeling of loving you
+    in a single moment, I would never let that
+    moment end.
+  </p>
+
+  <button onclick="goTo('letter')">
+    CONTINUE
+  </button>
+</section>
+
+<section class="letter" id="letter">
+  <div class="letter-card">
+
+    <div class="eyebrow">From Nametso, with love</div>
+
+    <h2>Dear Natali,</h2>
+
+    <p>
+      I don't know if I tell you enough,
+      but I genuinely love you.
+    </p>
+
+    <p>
+      I love the person you are, the way you make
+      me feel, and the little things that make you
+      uniquely you.
+    </p>
+
+    <p>
+      I know that life is not always easy.
+      We won't always have perfect days,
+      but I want you to know that what I feel
+      for you is real.
+    </p>
+
+    <p>
+      You are not just someone I love.
+      You are someone I appreciate,
+      respect and want to keep making
+      beautiful memories with.
+    </p>
+
+    <button onclick="reveal()">
+      THERE'S ONE MORE THING
+    </button>
+
+    <div class="secret" id="secret">
+      <div class="line"></div>
+
+      <h2>My favourite man.</h2>
+
+      <p>
+        I choose you, Natali.
+        Not because everything is perfect,
+        but because there is something about
+        you that makes my heart feel at home.
+      </p>
+
+      <p>
+        I love you more than I could ever
+        fit into a website.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="final">
+  <div class="eyebrow">And if you ever forget...</div>
+
+  <h1>It's You.</h1>
+
+  <div class="line"></div>
+
+  <p>
+    Out of all the people in this world,
+    there is one person I want to keep
+    choosing, loving and appreciating.
+  </p>
+
+  <h2>That person is you, Natali.</h2>
+
+  <div class="signature">
+    With all my love,<br>
+    Nametso.
+  </div>
+</section>
+
+<footer>
+  MADE WITH LOVE. JUST FOR YOU.
+</footer>
+
+<script>
+function goTo(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function reveal() {
+  document.getElementById("secret").style.display = "block";
+}
+</script>
+
+</body>
+</html>
